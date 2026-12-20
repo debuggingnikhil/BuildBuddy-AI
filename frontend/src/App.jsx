@@ -234,11 +234,36 @@ export default function App() {
       <main className="app-main">{pageContent}</main>
       <footer className="footer">
         <div className="container footer-inner">
-          <div>
-            <strong style={{ color: 'var(--text)' }}>BuildBuddy AI</strong> — Prompt to Project Planner
+          <div className="footer-brand-block">
+            <div className="footer-title-row">
+              <strong style={{ color: 'var(--text)' }}>BuildBuddy AI</strong>
+              <span className="footer-founder-badge">Founded &amp; Engineered by Nikhil</span>
+            </div>
+            <p className="footer-sub">
+              React · Vite · Java Spring Boot · Spring Security (JWT) · JPA (H2 / MySQL) · Gemini &amp; Claude APIs
+            </p>
           </div>
-          <div>
-            Built with React + Vite · Spring Boot + JWT Security · JPA (H2 / MySQL) · Gemini &amp; Claude APIs
+          <div className="footer-links-block">
+            <div className="footer-links">
+              <a
+                href="https://github.com/debuggingnikhil/BuildBuddy-AI"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-link"
+              >
+                Source Code
+              </a>
+              <span aria-hidden="true">·</span>
+              <a
+                href="https://github.com/debuggingnikhil"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-link"
+              >
+                GitHub @debuggingnikhil
+              </a>
+            </div>
+            <div className="footer-copy">© {new Date().getFullYear()} Nikhil · Built for production &amp; engineering portfolios</div>
           </div>
         </div>
       </footer>
