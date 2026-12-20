@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Backend build & local H2 data
+backend/target/
+backend/data/
+*.mv.db
+*.trace.db
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
