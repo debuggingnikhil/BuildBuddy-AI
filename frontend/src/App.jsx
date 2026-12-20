@@ -9,6 +9,8 @@ import { LandingPage } from './pages/LandingPage.jsx'
 import { ProjectDetailPage } from './pages/ProjectDetailPage.jsx'
 import { SavedProjectsPage } from './pages/SavedProjectsPage.jsx'
 
+const CURRENT_YEAR = new Date().getFullYear()
+
 function getInitialRoute() {
   const path = window.location.pathname
   if (!path || path === '/index.html') return '/'
@@ -263,7 +265,7 @@ export default function App() {
                 GitHub @debuggingnikhil
               </a>
             </div>
-            <div className="footer-copy">© {new Date().getFullYear()} Nikhil · Built for production &amp; engineering portfolios</div>
+            <div className="footer-copy">© {CURRENT_YEAR} Nikhil · Built for production &amp; engineering portfolios</div>
           </div>
         </div>
       </footer>
